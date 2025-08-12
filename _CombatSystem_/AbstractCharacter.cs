@@ -1,5 +1,6 @@
 ﻿namespace _CombatSystem_
 {
+    //Toutes les erreurs des tests unitaires se trouve ici
     public abstract class AbstractCharacter
     {
         private readonly string _characterName;

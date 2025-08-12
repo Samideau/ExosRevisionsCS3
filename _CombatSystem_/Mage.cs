@@ -39,7 +39,7 @@ namespace _CombatSystem_
         {
             void int damage_reduction = 0;
 
-            for (int spell_index = 0; spell_index <= _spellCount; spell_index++)
+            for (int spell_index = 0; spell_index < _spellCount; spell_index++)
             {
                 damage_reduction += _spellTable[spell_index].GetProtectionValue();
             }
